@@ -1,0 +1,13 @@
+{
+  "name": "solidpayment",
+  "version": "1.0.0",
+  "description": "The payment calculator for a salary including taxes (7.39% tax rate).",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["tax", "calculator", "salary"],
+  "author": "Sebastian Arbelaez Meneses",
+  "license": "MIT",
+  "type": "commonjs"
+}
